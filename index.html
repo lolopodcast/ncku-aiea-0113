@@ -2,7 +2,7 @@
 <html lang="en" class="dark">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Cl8AqEnyx8QSD2cQnw/LFxlAkNaQvaJzemjhD+3Qbkw=' 'sha256-2Unxw2h67a3O2shSYYZfKbF80nOZfn9rK/xTsvnUxN0=' 'sha256-NfT5dPSyvNRNpzljNH+JUuNB+DkJ5EmCJ9Tia5j2bw0=' 'sha256-WBAX+XQBSOwsLtIZ79J8TPbmwaabvyBTDdgzIwOaZHE=' 'sha256-nn1LOPzk9CisRiwLb69BRA+33wNluuN5utIWt4ZQ6WQ='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Cl8AqEnyx8QSD2cQnw/LFxlAkNaQvaJzemjhD+3Qbkw=' 'sha256-2Unxw2h67a3O2shSYYZfKbF80nOZfn9rK/xTsvnUxN0=' 'sha256-NfT5dPSyvNRNpzljNH+JUuNB+DkJ5EmCJ9Tia5j2bw0=' 'sha256-9vxKg3hNEXWPu8BcUEGbV9fAUJ0JbP8loRhW+h9K7/E=' 'sha256-nn1LOPzk9CisRiwLb69BRA+33wNluuN5utIWt4ZQ6WQ='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AIHE · Universities Must Redesign Courses Now | AI 時代，大學必須現在改造課程</title>
 <meta name="description" content="Pre-class study for the NCKU Agentic AI Workshop, 2027-01-13: a bilingual interactive course on redesigning university courses for the AI era. Prof. Shihmin Lo.">
@@ -1154,7 +1154,7 @@ const dict = {
     }],
     "mlab_nav": "7. 互動實驗室",
     "mlab_title": "互動實驗室",
-    "mlab_desc": "前四項幫您練習判斷，第五項「課程改造練習」是主軸：帶一項自己的作業，完成一頁改造計畫，帶到工作坊。您輸入的內容只留在這個瀏覽器。",
+    "mlab_desc": "前四項幫您練習判斷，第五項「課程改造練習」是主軸：帶一項自己的作業，完成一頁改造計畫，帶到工作坊。第六項是工作坊現場使用的口說測驗。前五項輸入的內容只留在這個瀏覽器。",
     "mlab_go": "直接到課程改造練習 ↓",
     "mlab_labs": [{
       "title": "任務分類：哪些工作最早受影響？",
@@ -1171,7 +1171,18 @@ const dict = {
     }, {
       "title": "課程改造練習：帶一項作業來",
       "desc": "回答五個問題，拆成三到四個階段，匯出一頁改造計畫。"
+    }, {
+      "title": "適性口說測驗：工作坊現場體驗",
+      "desc": "先看 30 秒示範（無聲，附中英字幕）。測驗共 5 題，由 AI 評分並給評語，只評內容，不評發音。"
     }],
+    "sp_note": "需要主持人發給的代碼，只在開放時段內可以作答。",
+    "sp_btn": "前往口說測驗 ↗",
+    "sp_vid": "適性口說測驗 30 秒示範影片",
+    "bd_t": "從手寫板書開始",
+    "bd_d": "這張手寫板書是本網站的起點：拍照後與 AI 多回合討論，整理成知識庫（KB.md），再做成圖解、簡報、影片和這個網站。",
+    "bd_d2": "您也可以從自己的板書或筆記開始設計教材與活動。上傳給 AI 前，請先確認照片中沒有學生姓名、成績等個資。",
+    "bd_open": "開啟原始大小 ↗",
+    "bd_alt": "駱世民教授的手寫板書：從總體環境、產業、企業五管到職能、大學與自主學習",
     "l_next": "下一題",
     "l_restart": "重新開始",
     "l_score": "答對 {c} / 已答 {n} / 共 {t} 題",
@@ -1365,7 +1376,7 @@ const dict = {
     },
     "mres_nav": "8. 學習資源",
     "mres_title": "學習資源與參考來源",
-    "mres_desc": "影片、參考文獻與資訊管理的最低要求都在這裡。每筆文獻都標示類型與查核程度，正式引用前請再核對原文。",
+    "mres_desc": "影片、手寫板書、參考文獻與資訊管理的最低要求都在這裡。每筆文獻都標示類型與查核程度，正式引用前請再核對原文。",
     "mres_video_desc": "英文口述，提供英文與繁體中文字幕，約 10 分鐘。",
     "mres_groups": ["工作與就業", "人機協作與組織", "學習與評量"],
     "mres_check": "查核",
@@ -2271,7 +2282,7 @@ const dict = {
     }],
     "mlab_nav": "7. Interactive Lab",
     "mlab_title": "Interactive Lab",
-    "mlab_desc": "The first four activities train your judgement. The fifth, Course Redesign, is the main one: take one of your own assignments, complete a one-page plan and bring it to the workshop. What you type stays in this browser.",
+    "mlab_desc": "The first four activities train your judgement. The fifth, Course Redesign, is the main one: take one of your own assignments, complete a one-page plan and bring it to the workshop. The sixth is the speaking test used at the workshop. What you type in the first five stays in this browser.",
     "mlab_go": "Go straight to Course Redesign ↓",
     "mlab_labs": [{
       "title": "Sort the tasks: which are affected first?",
@@ -2288,7 +2299,18 @@ const dict = {
     }, {
       "title": "Course Redesign: bring one assignment",
       "desc": "Answer five questions, split the work into three or four stages, and export a one-page plan."
+    }, {
+      "title": "Adaptive speaking test: try it at the workshop",
+      "desc": "Watch the 30-second demo first (silent, with Chinese and English captions). The test has five questions. AI scores each answer and gives comments on content only, not pronunciation."
     }],
+    "sp_note": "You need a code from the host, and the test only opens during the set time.",
+    "sp_btn": "Go to the speaking test ↗",
+    "sp_vid": "30-second demo of the adaptive speaking test",
+    "bd_t": "It started with handwritten notes",
+    "bd_d": "This handwritten board is where this site began. It was photographed, discussed with AI over many rounds and organised into a knowledge base (KB.md), which then became the infographics, slides, video and this website.",
+    "bd_d2": "You can also design materials and activities from your own board or notes. Before uploading a photo to AI, check that it shows no student names, grades or other personal data.",
+    "bd_open": "Open full size ↗",
+    "bd_alt": "Prof. Shihmin Lo's handwritten board, from the macro environment, industry and business functions to competency, universities and self-directed learning",
     "l_next": "Next",
     "l_restart": "Restart",
     "l_score": "Correct {c} / Answered {n} / Total {t}",
@@ -2482,7 +2504,7 @@ const dict = {
     },
     "mres_nav": "8. Learning Resources",
     "mres_title": "Learning Resources and References",
-    "mres_desc": "The video, the references and the minimum rules for data management are all here. Each reference shows its type and how far it was checked. Please check the original before citing it formally.",
+    "mres_desc": "The video, the handwritten board, the references and the minimum rules for data management are all here. Each reference shows its type and how far it was checked. Please check the original before citing it formally.",
     "mres_video_desc": "English narration with English and Traditional Chinese subtitles, about 10 minutes.",
     "mres_groups": ["Work and employment", "Human–AI collaboration and organisations", "Learning and assessment"],
     "mres_check": "Checked",
@@ -3932,7 +3954,28 @@ const RedesignLab = ({
     className: "text-sm text-green-700 dark:text-green-400"
   }, msg || t.rd_saved)), Bar());
 };
-const LABS = [TaskSortLab, EvidenceLab, AllocateLab, AmcLab, RedesignLab];
+const SpeakLab = ({
+  t
+}) => /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("video", {
+  controls: true,
+  playsInline: true,
+  muted: true,
+  preload: "none",
+  poster: "img/speaking-poster.jpg",
+  src: "img/speaking-demo.mp4",
+  width: 1920,
+  height: 1080,
+  "aria-label": t.sp_vid,
+  className: "w-full h-auto block rounded-xl border border-slate-200 dark:border-slate-700"
+}), /*#__PURE__*/React.createElement("p", {
+  className: "text-base mt-4 mb-4"
+}, t.sp_note), /*#__PURE__*/React.createElement("a", {
+  href: "speaking/",
+  target: "_blank",
+  rel: "noopener noreferrer",
+  className: `${btnPrimary} inline-block`
+}, t.sp_btn));
+const LABS = [TaskSortLab, EvidenceLab, AllocateLab, AmcLab, RedesignLab, SpeakLab];
 
 /* ---------- App ---------- */
 function App() {
@@ -4486,6 +4529,31 @@ function App() {
   }, t.m0_video_title), /*#__PURE__*/React.createElement("p", {
     className: "text-sm mt-1 opacity-90"
   }, t.mres_video_desc)))), /*#__PURE__*/React.createElement(Card, null, /*#__PURE__*/React.createElement("p", {
+    className: `font-serif font-bold text-xl mb-4 ${accent}`
+  }, t.bd_t), /*#__PURE__*/React.createElement("p", {
+    className: "text-base mb-4"
+  }, t.bd_d), /*#__PURE__*/React.createElement("a", {
+    href: "img/board.jpg",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    className: "block"
+  }, /*#__PURE__*/React.createElement("img", {
+    src: "img/board.jpg",
+    alt: t.bd_alt,
+    width: 2200,
+    height: 1551,
+    loading: "lazy",
+    className: "w-full h-auto block rounded-xl border border-slate-200 dark:border-slate-700"
+  })), /*#__PURE__*/React.createElement("p", {
+    className: "mt-2 mb-4 text-right"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "img/board.jpg",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    className: "text-sm font-bold text-[#8C1D2B] dark:text-[#E8D5B0] hover:underline"
+  }, t.bd_open)), /*#__PURE__*/React.createElement("p", {
+    className: "text-base"
+  }, t.bd_d2)), /*#__PURE__*/React.createElement(Card, null, /*#__PURE__*/React.createElement("p", {
     className: `font-serif font-bold text-xl mb-4 ${accent}`
   }, t.mres_floor), /*#__PURE__*/React.createElement("dl", {
     className: "space-y-2 text-base"
