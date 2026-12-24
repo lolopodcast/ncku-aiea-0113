@@ -76,6 +76,8 @@ ol.rules li{margin:0 0 10px}
 .bars b{display:block;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
 .bars b i{display:block;height:100%;background:var(--primary)}
 .item p{margin:6px 0}
+.item .qt{font-size:18px;font-weight:600;line-height:1.55;margin:8px 0 12px}
+.item ol.fb{margin:10px 0;padding-left:1.4em} .item ol.fb li{margin:0 0 6px}
 details{margin-top:6px;color:var(--muted);font-size:15px} summary{cursor:pointer}
 footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:13px;user-select:none}
 .hidden{display:none!important}
@@ -237,7 +239,7 @@ const T={
   grading:'評分中',gradingSub:'約需 5–30 秒，請不要關閉頁面',q:'第 {n} 題，共 {t} 題',
   retry:'重新送出這一題',resultTitle:'測驗結果',download:'下載 CSV',
   perItem:'逐題回饋',finalLevel:'最終程度',avg:'該程度平均',count:'該程度題數',attemptOf:'這是第 {a} 次，共 {m} 次機會。以最後一次完成的成績為準。',
-  concept:'概念正確',completeness:'完整性',reasoning:'推理',tip:'可以補充',transcript:'您說的內容（逐字稿）',
+  concept:'概念正確',completeness:'完整性',reasoning:'推理',strength:'做得好',gap:'可以加強',tip:'下次可以這樣補充',transcript:'您說的內容（逐字稿）',
   levels:['基本','中階','進階'],leave:'測驗進行中。離開將算用掉一次機會。',
   settings:'作答設定',autoRead:'自動朗讀題目',autoReadSub:'每題出現時自動唸一次；朗讀會占用準備時間',
   beep:'倒數提示音',beepSub:'錄音開始與結束前 5 秒，每秒嗶一聲',
@@ -272,7 +274,7 @@ const T={
   grading:'Scoring',gradingSub:'About 5–30 seconds. Keep this page open.',q:'Question {n} of {t}',
   retry:'Resend this answer',resultTitle:'Your results',download:'Download CSV',
   perItem:'Feedback by question',finalLevel:'Final level',avg:'Average at this level',count:'Questions at this level',attemptOf:'This was attempt {a} of {m}. The last completed attempt counts.',
-  concept:'Concepts',completeness:'Completeness',reasoning:'Reasoning',tip:'You could add',transcript:'What you said (transcript)',
+  concept:'Concepts',completeness:'Completeness',reasoning:'Reasoning',strength:'What worked',gap:'What was missing',tip:'Next time you could add',transcript:'What you said (transcript)',
   levels:['Basic','Intermediate','Advanced'],leave:'A test is in progress. Leaving will use up this attempt.',
   settings:'Settings',autoRead:'Read questions aloud',autoReadSub:'Each question is read once when it appears; this uses preparation time',
   beep:'Countdown beeps',beepSub:'One beep per second in the last 5 seconds before recording starts and ends',
@@ -474,7 +476,7 @@ function renderResult(rep){
   rep.items.forEach(it=>{
     const local=S.results.find(r=>r.order===it.order)||{};
     const el=document.createElement('div'); el.className='item';
-    el.innerHTML='<div class="top"><span class="h"></span><span class="sc"></span></div><div class="bars"></div><p class="fb"></p><p class="tp"></p>';
+    el.innerHTML='<div class="top"><span class="h"></span><span class="sc"></span></div><p class="qt"></p><div class="bars"></div><ol class="fb"></ol>';
     el.querySelector('.h').textContent=fmt(t('q'),{n:it.order,t:rep.items.length})+'・'+t('levels')[it.level];
     el.querySelector('.sc').textContent=it.score+' / 100';
     const bars=el.querySelector('.bars');
@@ -483,8 +485,10 @@ function renderResult(rep){
       const bar=document.createElement('b'); const i=document.createElement('i'); i.style.width=(val/max*100)+'%'; bar.appendChild(i);
       const n=document.createElement('span'); n.textContent=val+' / '+max; bars.append(l,bar,n);
     });
-    el.querySelector('.fb').textContent=it.feedback||'';
-    const tp=el.querySelector('.tp'); const strong=document.createElement('strong'); strong.textContent=t('tip')+'：'; tp.append(strong,document.createTextNode(it.tip||''));
+    el.querySelector('.qt').textContent=it.prompt||'';
+    const parts=String(it.feedback||'').split('\n').filter(Boolean), names=parts.length>1?[t('strength'),t('gap')]:[''];
+    if(it.tip){ parts.push(it.tip); names.push(t('tip')); }
+    parts.forEach((x,i)=>{const li=document.createElement('li'); if(names[i]){const b=document.createElement('strong'); b.textContent=names[i]+(S.lang==='zh'?'：':': '); li.append(b);} li.append(x); el.querySelector('.fb').append(li);});
     if(local.transcript){const d=document.createElement('details'); d.open=$('optTx').checked; d.className='tx'; const sm=document.createElement('summary'); sm.textContent=t('transcript'); const p=document.createElement('p'); p.textContent=local.transcript; d.append(sm,p); el.appendChild(d);}
     box.appendChild(el);
   });
