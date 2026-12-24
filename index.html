@@ -2,7 +2,7 @@
 <html lang="en" class="dark">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Cl8AqEnyx8QSD2cQnw/LFxlAkNaQvaJzemjhD+3Qbkw=' 'sha256-2Unxw2h67a3O2shSYYZfKbF80nOZfn9rK/xTsvnUxN0=' 'sha256-NfT5dPSyvNRNpzljNH+JUuNB+DkJ5EmCJ9Tia5j2bw0=' 'sha256-NzsHf6psTHH3sr4QGTO6BjMZyarufQVFpRIuAtvA4ok=' 'sha256-nn1LOPzk9CisRiwLb69BRA+33wNluuN5utIWt4ZQ6WQ='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Cl8AqEnyx8QSD2cQnw/LFxlAkNaQvaJzemjhD+3Qbkw=' 'sha256-2Unxw2h67a3O2shSYYZfKbF80nOZfn9rK/xTsvnUxN0=' 'sha256-NfT5dPSyvNRNpzljNH+JUuNB+DkJ5EmCJ9Tia5j2bw0=' 'sha256-gkLatmMdkc7ncBOuE0XPwpF62dY+v405z7lveTdnsM8=' 'sha256-nn1LOPzk9CisRiwLb69BRA+33wNluuN5utIWt4ZQ6WQ='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AIHE · Universities Must Redesign Courses Now | AI 時代，大學必須現在改造課程</title>
 <meta name="description" content="Pre-class study for the NCKU Agentic AI Workshop, 2027-01-13: a bilingual interactive course on redesigning university courses for the AI era. Prof. Shihmin Lo.">
@@ -850,7 +850,7 @@ const dict = {
       "q": "106 項實驗的後設分析中，人機組合在什麼情況下有增益？",
       "opts": ["AI 原本就比人更強時", "人完全照 AI 建議做時", "人原本就比 AI 更強時", "任務由新手單獨完成時"],
       "ans": "VFFTWxEVFhkXAg==",
-      "exp": "人較強時有增益（g = 0.46），AI 較強時反而變差（g = −0.54）。"
+      "exp": "人較強時有增益（g = 0.46），AI 較強時反而變差（g = −0.54）。g 是效果量：正值表示人機組合較好，負值表示較差。"
     }, {
       "q": "學生說「看起來很通順，應該沒錯」，缺少的是哪一項行為？",
       "opts": ["界定（Define）", "查核（Verify）", "分派（Allocate）", "協作（Collaborate）"],
@@ -959,6 +959,7 @@ const dict = {
     "m5_highlights": ["成果好不等於學會", "思考外包", "學習護欄", "形成性評量", "口說與實作", "撤除 AI 再做"],
     "m5_p1": "一項近千名高中生的實地實驗，把問題說得很清楚。使用一般聊天介面的學生，練習成績高 48%，撤除 AI 後考試卻低 17%。使用有學習護欄版本的學生，練習成績高 127%，考試則與對照組相近。所以問題不在用不用 AI，而在課程怎麼設計。",
     "m5_p2": "AI 可能拉大學生之間的差距：生成式 AI 對高層次思考的效果，在自我調節能力高的學生身上明顯較大（g = 0.86），低的學生較小（g = 0.28）。自主學習不是附加目標，而是先決條件。",
+    "m5_p2n": "g 是效果量：有用 AI 與沒用 AI 兩組的平均差距，除以兩組合併的標準差。粗略來說，0.2 小、0.5 中、0.8 大。",
     "m5_p3": "自主學習（SDL）是學習者主導整段學習，包括學什麼、為何學、如何判斷學會；自我調節學習（SRL）則是在任務中設定目標、監控並調整。SDL 範圍較大，SRL 是其中的核心運作。課程設計的責任，是讓學生在每個單元都走完一次循環；其中「撤除 AI 再做」最常被省略，卻最能分辨學會與只是交出成果。",
     "m5_p4": "評量要跟著轉向：提高形成性評量的比重，增加口說與實作，採用小組任務與同儕互評，並以 PBL、PjBL、TBL 取代從頭講到尾。文獻的方向一致，但多半是設計建議，直接比較不同評量方式效果的證據仍少，所以這是合理的方向，不是定論。",
     "m5_p5": "教授也應該先與 AI 協作：請顧問模擬學生作答，找出作業的弱點；請管家整理課程知識庫與口試題庫；請工程師製作即時問答與互評工具。但學習目標、資料是否正確、評分標準與最後成績，必須自己決定。",
@@ -1253,7 +1254,7 @@ const dict = {
     }, {
       "t": "「人加上 AI，平均而言一定勝過單獨的人或單獨的 AI。」",
       "a": 1,
-      "w": "平均優於只有人，卻不如「人或 AI 中較強的一方」（g = −0.23）。"
+      "w": "平均優於只有人，卻不如「人或 AI 中較強的一方」（g = −0.23；g 是效果量，負值表示人機組合較差）。"
     }, {
       "t": "「在受訪的 10 至 199 人企業中，63.9% 認為導入 AI 的障礙是尚無明確應用需求。」",
       "a": 0,
@@ -1973,7 +1974,7 @@ const dict = {
       "q": "In the meta-analysis of 106 experiments, when did human–AI pairs gain?",
       "opts": ["When the AI was already stronger", "When people followed AI completely", "When the human was already stronger", "When a novice did the task alone"],
       "ans": "VFFTWxEVFhkXAg==",
-      "exp": "Gains appeared when the human was stronger (g = 0.46), losses when the AI was (g = −0.54)."
+      "exp": "Gains appeared when the human was stronger (g = 0.46), losses when the AI was (g = −0.54). Here g is an effect size: positive means the pair did better, negative means it did worse."
     }, {
       "q": "A student says, “It reads well, so it must be right.” Which behaviour is missing?",
       "opts": ["Define the problem", "Verify the result", "Allocate the tasks", "Collaborate on versions"],
@@ -2082,6 +2083,7 @@ const dict = {
     "m5_highlights": ["Good output is not learning", "Offloading", "Learning safeguards", "Formative assessment", "Speaking and doing", "Redo without AI"],
     "m5_p1": "A field experiment with nearly a thousand high school students makes the point clearly. Students using an ordinary chat tool scored 48 per cent higher in practice, but 17 per cent lower in the exam once AI was removed. Students using a version with learning safeguards scored 127 per cent higher in practice, and about the same as the control group in the exam. The question is not whether to use AI, but how the course is designed.",
     "m5_p2": "AI may widen the gap between students. Its effect on higher-order thinking is clearly larger for students with strong self-regulation (g = 0.86) than for those with weak self-regulation (g = 0.28). Self-direction is not an extra goal; it is a precondition.",
+    "m5_p2n": "g is an effect size: the difference between the average scores of the groups with and without AI, divided by the two groups’ pooled standard deviation. As a rough guide, 0.2 is small, 0.5 medium and 0.8 large.",
     "m5_p3": "In self-directed learning (SDL), learners lead the whole process: what to learn, why, and how to judge whether they have learned. Self-regulated learning (SRL) means setting goals, monitoring and adjusting within a task. SDL is broader, and SRL is at its core. A course should take students through one full cycle in every unit. Redoing the work without AI is the step most often skipped, yet it best separates learning from merely handing something in.",
     "m5_p4": "Assessment must shift accordingly: more formative assessment, more speaking and hands-on work, team tasks and peer review, with PBL, PjBL and TBL replacing continuous lecturing. The literature points the same way, but most of it offers design advice. Direct comparisons of assessment methods are still few, so this is a reasonable direction rather than a settled conclusion.",
     "m5_p5": "Professors should collaborate with AI first. Ask the advisor to answer as a student would and expose weaknesses in an assignment. Ask the butler to organise the course knowledge base and oral exam questions. Ask the engineer to build live Q&A and peer review tools. But learning goals, the accuracy of materials, marking criteria and final grades remain your decisions.",
@@ -2376,7 +2378,7 @@ const dict = {
     }, {
       "t": "“On average, a person with AI always beats a person alone or AI alone.”",
       "a": 1,
-      "w": "The pair beats humans alone, but on average does worse than the stronger of the two (g = −0.23)."
+      "w": "The pair beats humans alone, but on average does worse than the stronger of the two (g = −0.23; g is an effect size, and a negative value means the pair did worse)."
     }, {
       "t": "“Among surveyed firms with 10 to 199 staff, 63.9% say a barrier to AI is having no clear use for it.”",
       "a": 0,
@@ -4419,7 +4421,9 @@ function App() {
       className: "space-y-5"
     }, /*#__PURE__*/React.createElement(Label, null, t.deep_dive_label), /*#__PURE__*/React.createElement("p", null, t[`${k}_p1`]), /*#__PURE__*/React.createElement("p", {
       className: "p-4 bg-slate-100 dark:bg-slate-800 rounded-lg font-serif text-[#8C1D2B] dark:text-[#E8D5B0]"
-    }, t[`${k}_p2`]), /*#__PURE__*/React.createElement("p", null, t[`${k}_p3`]), t[`${k}_p4`] && /*#__PURE__*/React.createElement("p", null, t[`${k}_p4`]), t[`${k}_p5`] && /*#__PURE__*/React.createElement("p", null, t[`${k}_p5`])), /*#__PURE__*/React.createElement(Infographic, {
+    }, t[`${k}_p2`]), t[`${k}_p2n`] && /*#__PURE__*/React.createElement("p", {
+    className: "text-sm text-slate-500 dark:text-slate-400"
+  }, t[`${k}_p2n`]), /*#__PURE__*/React.createElement("p", null, t[`${k}_p3`]), t[`${k}_p4`] && /*#__PURE__*/React.createElement("p", null, t[`${k}_p4`]), t[`${k}_p5`] && /*#__PURE__*/React.createElement("p", null, t[`${k}_p5`])), /*#__PURE__*/React.createElement(Infographic, {
       name: `M${module}`,
       alt: t[`${k}_title`],
       t: t
