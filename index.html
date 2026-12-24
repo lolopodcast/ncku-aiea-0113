@@ -2,7 +2,7 @@
 <html lang="en" class="dark">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Cl8AqEnyx8QSD2cQnw/LFxlAkNaQvaJzemjhD+3Qbkw=' 'sha256-2Unxw2h67a3O2shSYYZfKbF80nOZfn9rK/xTsvnUxN0=' 'sha256-NfT5dPSyvNRNpzljNH+JUuNB+DkJ5EmCJ9Tia5j2bw0=' 'sha256-9vxKg3hNEXWPu8BcUEGbV9fAUJ0JbP8loRhW+h9K7/E=' 'sha256-nn1LOPzk9CisRiwLb69BRA+33wNluuN5utIWt4ZQ6WQ='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Cl8AqEnyx8QSD2cQnw/LFxlAkNaQvaJzemjhD+3Qbkw=' 'sha256-2Unxw2h67a3O2shSYYZfKbF80nOZfn9rK/xTsvnUxN0=' 'sha256-NfT5dPSyvNRNpzljNH+JUuNB+DkJ5EmCJ9Tia5j2bw0=' 'sha256-NzsHf6psTHH3sr4QGTO6BjMZyarufQVFpRIuAtvA4ok=' 'sha256-nn1LOPzk9CisRiwLb69BRA+33wNluuN5utIWt4ZQ6WQ='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AIHE · Universities Must Redesign Courses Now | AI 時代，大學必須現在改造課程</title>
 <meta name="description" content="Pre-class study for the NCKU Agentic AI Workshop, 2027-01-13: a bilingual interactive course on redesigning university courses for the AI era. Prof. Shihmin Lo.">
@@ -650,7 +650,7 @@ const dict = {
     "m2_p1": "職位帶出職責，職責要求職能。大學畢業生多半從基層進入，而基層的知識工作，正是 AI 最先接手的部分。用兩個問題就能初步判斷：工作以動腦動口為主，還是動手動腳？線上就能完成，還是必須在現場？依實際使用資料計算，程式設計師、客服、資料輸入與財務分析的 AI 涵蓋程度最高；廚師、機車技師等約三成工作者則為零。",
     "m2_p2": "教授也在這張表裡。課堂經營必須在現場，所以受影響的是「講述」，不是「帶領學習」。",
     "m2_p3": "美國的證據在 2026 年下半年明顯增加。企業採用 AI 程式工具一年後，每季技術職招募減少 29%，離職卻沒有顯著增加。最容易被 AI 影響的前 10% 科系，畢業後初期就業率下降 5 個百分點，起薪下降 13%。不過，也有調查顯示，表示 AI 使基層招募增加的雇主多於減少的，所以結論仍要保留。",
-    "m2_p4": "台灣的情況不同。2026 年 11 月整體失業率 3.31%，職缺並不少，但需求最多的類別多半要在現場、面對面或動手；大學生期待的辦公室工作，則越來越要求會用 AI。這是職缺與人才對不上，不宜直接套用美國的結論。",
+    "m2_p4": "台灣的情況不同。2026 年 11 月整體失業率 3.31%；15 到 24 歲的失業率全年在 11.1% 到 11.7% 之間小幅變動，沒有證據能歸因於 AI。看得到的改變在職缺要求：104 平台上，AI 相關的專案／產品管理職缺比 2022 年增加 263%。因此不宜直接套用美國的結論。",
     "m2_p5": "無論如何，缺口已經出現。過去大學教書本知識，企業從基層工作訓練新人。當企業少雇新人，沒有人再替大學補上經驗這一段。大學必須把課程做成練功場，而且不能只期待企業多開實習名額。",
     "m2_visuals": [{
       "type": "matrix",
@@ -735,7 +735,7 @@ const dict = {
       "q": "關於台灣青年就業與 AI，哪一種說法較穩妥？",
       "opts": ["11.38% 的失業率證明 AI 搶走工作", "目前沒有證據能直接歸因於 AI", "台灣與美國情況相同，可直接套用", "職缺大減，新鮮人幾乎找不到工作"],
       "ans": "VFFTWxEVFhkXAQ==",
-      "exp": "台灣職缺不少，改變的是要求；目前沒有證據能把青年失業直接歸因於 AI。"
+      "exp": "台灣目前看得到的是職缺要求改變；沒有證據能把青年失業直接歸因於 AI。"
     }, {
       "q": "下列哪一項任務，依兩個問題判斷最早受影響？",
       "opts": ["線上財務報表分析", "到府維修冷氣設備", "醫院病房日常照護", "法庭上的現場答辯"],
@@ -764,7 +764,7 @@ const dict = {
     "m3_p1": "Competency 在教育領域常譯為「素養」，在人力資源領域常譯為「職能」。它可以寫成條件函數：f(K, S, A｜情境, 任務)。知識、技能、態度是人具備的條件；情境與任務是給定的條件，不是另外相加的能力。同一個人換了情境，勝任程度就可能不同，所以不能只用紙筆測驗判斷，要在任務中觀察。",
     "m3_p2": "同一份工作常常同時存在 HI with AI（互補）與 HI vs. AI（替代）。學生的目標，是把自己的工作從 vs. 移向 with。",
     "m3_p3": "「人」是同事、顧客與夥伴；「機」是 AI 模型與代理、機器人和設備；「物」包含資料與情境。面對 AI，學生可以請教顧問（聊天機器人）、交辦管家（任務代理）、委託工程師（程式代理）。不論哪一種角色，問對問題、交代清楚目標與權限、定規格與驗收，都是人的工作。",
-    "m3_p4": "協作要照 PDCA 走：先界定問題並分派任務，再反覆修改版本，接著查核來源與邏輯，最後能獨立說明並改善下一版。一項涵蓋 106 項實驗的後設分析發現，人原本較強時，人機組合有增益；AI 較強時，組合反而變差。所以專業基礎更需要教，分派任務是關鍵能力，而小組加上 AI，也比一個人加上 AI 更容易做出頂尖成果。",
+    "m3_p4": "協作要照 PDCA 走：先界定問題並分派任務，再反覆修改版本，接著查核來源與邏輯，最後能獨立說明並改善下一版。一項涵蓋 106 項實驗的後設分析發現，人原本較強時，人機組合有增益；AI 較強時，組合反而變差。所以專業基礎更需要教，分派任務是關鍵能力，而在一項實地實驗中，小組加上 AI 做出頂尖成果的機會最高，只是與其他組別的差距還不夠確定。",
     "m3_visuals": [{
       "type": "cards",
       "title": "學生怎麼把 AI 當作協作者",
@@ -1233,7 +1233,7 @@ const dict = {
     "ev_items": [{
       "t": "「台灣青年失業率 11.38%，證明 AI 搶走了年輕人的工作。」",
       "a": 1,
-      "w": "分母是勞動力，數字在 4 月到 11 月間幾乎沒變，而且主計總處說明多為初次尋職。它不能證明 AI 的影響。"
+      "w": "分母是勞動力，數字全年在 11.1% 到 11.7% 之間小幅變動，而且主計總處說明多為初次尋職。它不能證明 AI 的影響。"
     }, {
       "t": "「美國企業採用 AI 程式工具一年後，每季技術職招募減少約 29%。」",
       "a": 0,
@@ -1417,14 +1417,9 @@ const dict = {
       "desc": "AI 開發公司自行發布；部分數字由轉述比對"
     }, {
       "n": 7,
-      "label": "行政院主計總處 DGBAS (2026). 115 年 11 月人力資源調查統計",
-      "url": "https://www.stat.gov.tw/News_NoticeCalendar_Content.aspx?Ln=1&MetaI_D=149",
-      "desc": "官方統計；數字經報導比對，連結為失業定義"
-    }, {
-      "n": 8,
-      "label": "1111 人力銀行 (2026). 新鮮人友善職缺統計",
-      "url": null,
-      "desc": "平台資料，經媒體轉述"
+      "label": "行政院主計總處 DGBAS (2026). 115 年 11 月就業失業統計",
+      "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236955",
+      "desc": "官方統計；已核對原始新聞稿"
     }, {
       "n": 9,
       "label": "張仁家、周韶珍 (2026). 從人才市場趨勢看企業 AI 人才需求及培育方向. 台灣勞工季刊, 88",
@@ -1452,9 +1447,9 @@ const dict = {
       "desc": "預印本；已查核摘要"
     }, {
       "n": 12,
-      "label": "Dell’Acqua et al. Field experiment with 791 employees",
-      "url": "https://phys.org/news/2026-12-tool-teammate-human-ai-collaboration.html",
-      "desc": "只查核研究新聞稿"
+      "label": "Dell’Acqua et al. (2026). The cybernetic teammate. Organization Science, 37(4)",
+      "url": "https://doi.org/10.1287/orsc.2025.20702",
+      "desc": "同儕審查期刊；已查核摘要與主要結果"
     }, {
       "n": 13,
       "label": "Chen, Su & Tsai (2007). Competitive tension: The AMC perspective. Academy of Management Journal, 50(1)",
@@ -1492,14 +1487,14 @@ const dict = {
       "desc": "同儕審查期刊；已查核內文"
     }, {
       "n": 20,
-      "label": "Higher education assessments in the age of GenAI: a systematic review (2026). IJETHE",
+      "label": "Crompton & Burke (2026). Higher education assessments in the age of GenAI. IJETHE, 23, 56",
       "url": "https://doi.org/10.1186/s41239-026-00627-4",
-      "desc": "同儕審查期刊；只查核摘要節錄"
+      "desc": "同儕審查期刊；已查核摘要"
     }, {
       "n": 21,
-      "label": "Chen, Yan et al. (2026). Problem-based and project-based learning for generative AI-supported education. Acta Psychologica",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0001691826015350",
-      "desc": "期刊；只查核摘要"
+      "label": "Chen, Yan, Fu & Huang (2026). Problem-based and project-based learning for generative AI-supported education. Acta Psychologica, 270",
+      "url": "https://doi.org/10.1016/j.actpsy.2026.107734",
+      "desc": "同儕審查期刊；已查核摘要"
     }, {
       "n": 22,
       "label": "OECD (2026). OECD Digital Education Outlook 2026",
@@ -1778,7 +1773,7 @@ const dict = {
     "m2_p1": "A position brings responsibilities, and responsibilities call for competency. Most graduates enter at the base level, and base-level knowledge work is what AI takes on first. Two questions give a quick test. Is the work mainly thinking and talking, or is it hands-on? Can it be finished online, or must someone be there? Based on actual use, AI covers the most tasks in programming, customer service, data entry and financial analysis. For about three in ten workers, such as cooks and motorcycle mechanics, coverage is zero.",
     "m2_p2": "Professors are on this map too. A classroom must be run in person, so what is affected is lecturing, not leading people to learn.",
     "m2_p3": "Evidence from the United States grew clearly in the second half of 2026. One year after firms adopted an AI coding tool, quarterly technical hiring fell by 29 per cent, while departures did not rise significantly. For the 10 per cent of majors most exposed to AI, early employment after graduation fell by 5 percentage points and starting pay by 13 per cent. Yet one survey found more employers saying AI had increased entry-level hiring than reduced it, so conclusions need care.",
-    "m2_p4": "Taiwan is different. Overall unemployment was 3.31 per cent in November 2026, and there is no shortage of vacancies. But the roles most in demand are mostly on site, face to face or hands-on, while the office jobs graduates hope for increasingly ask for AI skills. This is a mismatch between jobs and people, and U.S. conclusions should not simply be applied here.",
+    "m2_p4": "Taiwan is different. Overall unemployment was 3.31 per cent in November 2026. The rate for ages 15 to 24 moved only slightly during the year, between 11.1 and 11.7 per cent, and no evidence links it to AI. What has visibly changed is what employers ask for: on the 104 platform, AI-related project and product roles are up 263 per cent on 2022. U.S. conclusions should not simply be applied here.",
     "m2_p5": "Either way, a gap has opened. Universities used to teach book knowledge while firms trained newcomers through base-level work. If firms hire fewer newcomers, no one supplies that experience for us. Universities must turn courses into training grounds, and cannot simply hope that firms will offer more internships.",
     "m2_visuals": [{
       "type": "matrix",
@@ -1863,7 +1858,7 @@ const dict = {
       "q": "Which statement about young workers and AI in Taiwan is safest?",
       "opts": ["The 11.38% rate proves that AI has taken jobs", "No evidence yet links it directly to AI", "Taiwan matches the U.S., so results apply directly", "Vacancies collapsed and graduates find no work"],
       "ans": "VFFTWxEVFhkXAQ==",
-      "exp": "Vacancies remain plentiful; requirements changed. No evidence directly links youth unemployment to AI."
+      "exp": "What has visibly changed is what employers ask for. No evidence directly links youth unemployment to AI."
     }, {
       "q": "By the two-question test, which task is affected earliest?",
       "opts": ["Analysing financial reports online", "Repairing an air conditioner at home", "Daily care on a hospital ward", "Arguing a case in a courtroom"],
@@ -1892,7 +1887,7 @@ const dict = {
     "m3_p1": "In Chinese, educators and HR specialists translate “competency” differently, but the English term is the same. It can be written as a conditional function: f(K, S, A | context, task). Knowledge, skills and attitudes belong to the person. Context and task are given conditions, not extra abilities to add on. Change the context and the same person may be less competent, so a written test is not enough. We need to observe people at work on tasks.",
     "m3_p2": "The same job often contains both HI with AI (complement) and HI vs. AI (substitution). A student’s goal is to move their work from “versus” to “with”.",
     "m3_p3": "“People” means colleagues, customers and partners. “Machines” are AI models and agents, robots and equipment. “Things” include data and context. With AI, students can consult an advisor (a chatbot), assign work to a butler (a task agent), or commission an engineer (a coding agent). In every case, asking the right question, setting goals and access rights, writing the specification and accepting the work remain human jobs.",
-    "m3_p4": "Collaboration should follow PDCA. Define the problem and allocate tasks, revise through several versions, verify sources and logic, then explain the work unaided and improve the next version. A meta-analysis of 106 experiments found gains when the human was the stronger partner, and losses when the AI was stronger. So foundations matter more than before, allocation is a key ability, and teams with AI are more likely than individuals with AI to produce the very best work.",
+    "m3_p4": "Collaboration should follow PDCA. Define the problem and allocate tasks, revise through several versions, verify sources and logic, then explain the work unaided and improve the next version. A meta-analysis of 106 experiments found gains when the human was the stronger partner, and losses when the AI was stronger. So foundations matter more than before, allocation is a key ability, and in one field experiment teams with AI had the highest chance of producing the very best work, although the gap with other groups is not yet certain.",
     "m3_visuals": [{
       "type": "cards",
       "title": "How students treat AI as a collaborator",
@@ -2361,7 +2356,7 @@ const dict = {
     "ev_items": [{
       "t": "“Taiwan’s youth unemployment of 11.38% proves AI has taken young people’s jobs.”",
       "a": 1,
-      "w": "The base is the labour force, the figure hardly moved from April to November, and the statistics office says many are first-time job seekers. It does not prove an AI effect."
+      "w": "The base is the labour force, the figure moved only between 11.1% and 11.7% during the year, and the statistics office says many are first-time job seekers. It does not prove an AI effect."
     }, {
       "t": "“One year after firms adopted an AI coding tool, quarterly technical hiring fell by about 29%.”",
       "a": 0,
@@ -2545,14 +2540,9 @@ const dict = {
       "desc": "Published by an AI developer; some figures checked through secondary sources"
     }, {
       "n": 7,
-      "label": "行政院主計總處 DGBAS (2026). 115 年 11 月人力資源調查統計",
-      "url": "https://www.stat.gov.tw/News_NoticeCalendar_Content.aspx?Ln=1&MetaI_D=149",
-      "desc": "Official statistics; figures checked through news reports; link gives the definition"
-    }, {
-      "n": 8,
-      "label": "1111 人力銀行 (2026). 新鮮人友善職缺統計",
-      "url": null,
-      "desc": "Platform data, reported by the media"
+      "label": "行政院主計總處 DGBAS (2026). 115 年 11 月就業失業統計",
+      "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236955",
+      "desc": "Official statistics; checked against the original release"
     }, {
       "n": 9,
       "label": "張仁家、周韶珍 (2026). 從人才市場趨勢看企業 AI 人才需求及培育方向. 台灣勞工季刊, 88",
@@ -2580,9 +2570,9 @@ const dict = {
       "desc": "Preprint; abstract checked"
     }, {
       "n": 12,
-      "label": "Dell’Acqua et al. Field experiment with 791 employees",
-      "url": "https://phys.org/news/2026-12-tool-teammate-human-ai-collaboration.html",
-      "desc": "Press release only"
+      "label": "Dell’Acqua et al. (2026). The cybernetic teammate. Organization Science, 37(4)",
+      "url": "https://doi.org/10.1287/orsc.2025.20702",
+      "desc": "Peer-reviewed; abstract and main results checked"
     }, {
       "n": 13,
       "label": "Chen, Su & Tsai (2007). Competitive tension: The AMC perspective. Academy of Management Journal, 50(1)",
@@ -2620,14 +2610,14 @@ const dict = {
       "desc": "Peer-reviewed; text checked"
     }, {
       "n": 20,
-      "label": "Higher education assessments in the age of GenAI: a systematic review (2026). IJETHE",
+      "label": "Crompton & Burke (2026). Higher education assessments in the age of GenAI. IJETHE, 23, 56",
       "url": "https://doi.org/10.1186/s41239-026-00627-4",
-      "desc": "Peer-reviewed; abstract extracts only"
+      "desc": "Peer-reviewed; abstract checked"
     }, {
       "n": 21,
-      "label": "Chen, Yan et al. (2026). Problem-based and project-based learning for generative AI-supported education. Acta Psychologica",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0001691826015350",
-      "desc": "Journal; abstract only"
+      "label": "Chen, Yan, Fu & Huang (2026). Problem-based and project-based learning for generative AI-supported education. Acta Psychologica, 270",
+      "url": "https://doi.org/10.1016/j.actpsy.2026.107734",
+      "desc": "Peer-reviewed; abstract checked"
     }, {
       "n": 22,
       "label": "OECD (2026). OECD Digital Education Outlook 2026",
